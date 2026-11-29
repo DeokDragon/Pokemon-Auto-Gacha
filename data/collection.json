@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 356,
-  "updatedAt": "2026-11-28T21:05:17.977Z",
+  "totalPulls": 357,
+  "updatedAt": "2026-11-29T02:01:26.724Z",
   "lastPull": {
-    "id": 708,
-    "name": "phantump",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/708.png",
+    "id": 629,
+    "name": "vullaby",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png",
     "types": [
-      "ghost",
-      "grass"
+      "dark",
+      "flying"
     ],
-    "totalStats": 309,
+    "totalStats": 370,
     "grade": "N",
-    "pulledAt": "2026-11-28T21:05:17.977Z"
+    "pulledAt": "2026-11-29T02:01:26.724Z"
   },
   "pulls": [
+    {
+      "id": 629,
+      "name": "vullaby",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2026-11-29T02:01:26.724Z"
+    },
     {
       "id": 708,
       "name": "phantump",
@@ -116,17 +128,6 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-11-26T03:14:07.852Z"
-    },
-    {
-      "id": 106,
-      "name": "hitmonlee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-11-25T20:47:12.377Z"
     }
   ],
   "pokemon": {
@@ -2896,10 +2897,10 @@
       "totalStats": 370,
       "grade": "N",
       "pulledAt": "2026-10-04T23:11:47.956Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-04T23:11:47.956Z",
-      "lastPulledAt": "2026-10-28T02:16:38.938Z"
+      "lastPulledAt": "2026-11-29T02:01:26.724Z"
     },
     "630": {
       "id": 630,
