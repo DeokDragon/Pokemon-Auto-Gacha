@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 357,
-  "updatedAt": "2026-11-29T02:01:26.724Z",
+  "totalPulls": 358,
+  "updatedAt": "2026-11-29T10:16:24.265Z",
   "lastPull": {
-    "id": 629,
-    "name": "vullaby",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png",
+    "id": 468,
+    "name": "togekiss",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png",
     "types": [
-      "dark",
+      "fairy",
       "flying"
     ],
-    "totalStats": 370,
-    "grade": "N",
-    "pulledAt": "2026-11-29T02:01:26.724Z"
+    "totalStats": 545,
+    "grade": "SR",
+    "pulledAt": "2026-11-29T10:16:24.265Z"
   },
   "pulls": [
+    {
+      "id": 468,
+      "name": "togekiss",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 545,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T10:16:24.265Z"
+    },
     {
       "id": 629,
       "name": "vullaby",
@@ -117,17 +129,6 @@
       "totalStats": 365,
       "grade": "N",
       "pulledAt": "2026-11-26T12:51:45.266Z"
-    },
-    {
-      "id": 408,
-      "name": "cranidos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 350,
-      "grade": "N",
-      "pulledAt": "2026-11-26T03:14:07.852Z"
     }
   ],
   "pokemon": {
@@ -2372,6 +2373,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T10:46:04.968Z",
       "lastPulledAt": "2026-09-27T10:46:04.968Z"
+    },
+    "468": {
+      "id": 468,
+      "name": "togekiss",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 545,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T10:16:24.265Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T10:16:24.265Z",
+      "lastPulledAt": "2026-11-29T10:16:24.265Z"
     },
     "469": {
       "id": 469,
