@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 360,
-  "updatedAt": "2026-11-30T00:54:02.839Z",
+  "totalPulls": 361,
+  "updatedAt": "2026-11-30T09:35:56.658Z",
   "lastPull": {
-    "id": 946,
-    "name": "bramblin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
+    "id": 302,
+    "name": "sableye",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png",
     "types": [
-      "grass",
+      "dark",
       "ghost"
     ],
-    "totalStats": 275,
+    "totalStats": 380,
     "grade": "N",
-    "pulledAt": "2026-11-30T00:54:02.839Z"
+    "pulledAt": "2026-11-30T09:35:56.658Z"
   },
   "pulls": [
+    {
+      "id": 302,
+      "name": "sableye",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png",
+      "types": [
+        "dark",
+        "ghost"
+      ],
+      "totalStats": 380,
+      "grade": "N",
+      "pulledAt": "2026-11-30T09:35:56.658Z"
+    },
     {
       "id": 946,
       "name": "bramblin",
@@ -119,17 +131,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-11-27T14:03:50.946Z"
-    },
-    {
-      "id": 963,
-      "name": "finizen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 315,
-      "grade": "N",
-      "pulledAt": "2026-11-27T04:19:27.127Z"
     }
   ],
   "pokemon": {
@@ -1661,6 +1662,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T16:15:58.701Z",
       "lastPulledAt": "2026-11-06T16:15:58.701Z"
+    },
+    "302": {
+      "id": 302,
+      "name": "sableye",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png",
+      "types": [
+        "dark",
+        "ghost"
+      ],
+      "totalStats": 380,
+      "grade": "N",
+      "pulledAt": "2026-11-30T09:35:56.658Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T09:35:56.658Z",
+      "lastPulledAt": "2026-11-30T09:35:56.658Z"
     },
     "306": {
       "id": 306,
