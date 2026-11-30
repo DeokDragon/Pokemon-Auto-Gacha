@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 359,
-  "updatedAt": "2026-11-29T18:45:41.627Z",
+  "totalPulls": 360,
+  "updatedAt": "2026-11-30T00:54:02.839Z",
   "lastPull": {
-    "id": 730,
-    "name": "primarina",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/730.png",
+    "id": 946,
+    "name": "bramblin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
     "types": [
-      "water",
-      "fairy"
+      "grass",
+      "ghost"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-11-29T18:45:41.627Z"
+    "totalStats": 275,
+    "grade": "N",
+    "pulledAt": "2026-11-30T00:54:02.839Z"
   },
   "pulls": [
+    {
+      "id": 946,
+      "name": "bramblin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-11-30T00:54:02.839Z"
+    },
     {
       "id": 730,
       "name": "primarina",
@@ -118,18 +130,6 @@
       "totalStats": 315,
       "grade": "N",
       "pulledAt": "2026-11-27T04:19:27.127Z"
-    },
-    {
-      "id": 877,
-      "name": "morpeko-full-belly",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png",
-      "types": [
-        "electric",
-        "dark"
-      ],
-      "totalStats": 436,
-      "grade": "R",
-      "pulledAt": "2026-11-26T22:10:51.294Z"
     }
   ],
   "pokemon": {
@@ -4506,6 +4506,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T22:13:32.415Z",
       "lastPulledAt": "2026-10-03T22:13:32.415Z"
+    },
+    "946": {
+      "id": 946,
+      "name": "bramblin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-11-30T00:54:02.839Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T00:54:02.839Z",
+      "lastPulledAt": "2026-11-30T00:54:02.839Z"
     },
     "948": {
       "id": 948,
