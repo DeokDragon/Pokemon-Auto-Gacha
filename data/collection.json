@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 361,
-  "updatedAt": "2026-11-30T09:35:56.658Z",
+  "totalPulls": 362,
+  "updatedAt": "2026-11-30T22:53:57.079Z",
   "lastPull": {
-    "id": 302,
-    "name": "sableye",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png",
+    "id": 296,
+    "name": "makuhita",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png",
     "types": [
-      "dark",
-      "ghost"
+      "fighting"
     ],
-    "totalStats": 380,
+    "totalStats": 237,
     "grade": "N",
-    "pulledAt": "2026-11-30T09:35:56.658Z"
+    "pulledAt": "2026-11-30T22:53:57.079Z"
   },
   "pulls": [
+    {
+      "id": 296,
+      "name": "makuhita",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 237,
+      "grade": "N",
+      "pulledAt": "2026-11-30T22:53:57.079Z"
+    },
     {
       "id": 302,
       "name": "sableye",
@@ -120,17 +130,6 @@
       "totalStats": 340,
       "grade": "N",
       "pulledAt": "2026-11-27T22:39:55.527Z"
-    },
-    {
-      "id": 36,
-      "name": "clefable",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 483,
-      "grade": "R",
-      "pulledAt": "2026-11-27T14:03:50.946Z"
     }
   ],
   "pokemon": {
@@ -1662,6 +1661,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T16:15:58.701Z",
       "lastPulledAt": "2026-11-06T16:15:58.701Z"
+    },
+    "296": {
+      "id": 296,
+      "name": "makuhita",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 237,
+      "grade": "N",
+      "pulledAt": "2026-11-30T22:53:57.079Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T22:53:57.079Z",
+      "lastPulledAt": "2026-11-30T22:53:57.079Z"
     },
     "302": {
       "id": 302,
