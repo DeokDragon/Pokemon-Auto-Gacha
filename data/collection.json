@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 367,
-  "updatedAt": "2026-12-04T16:27:05.711Z",
+  "totalPulls": 368,
+  "updatedAt": "2026-12-04T23:28:09.339Z",
   "lastPull": {
-    "id": 188,
-    "name": "skiploom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/188.png",
+    "id": 578,
+    "name": "duosion",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
     "types": [
-      "grass",
-      "flying"
+      "psychic"
     ],
-    "totalStats": 340,
+    "totalStats": 370,
     "grade": "N",
-    "pulledAt": "2026-12-04T16:27:05.711Z"
+    "pulledAt": "2026-12-04T23:28:09.339Z"
   },
   "pulls": [
+    {
+      "id": 578,
+      "name": "duosion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2026-12-04T23:28:09.339Z"
+    },
     {
       "id": 188,
       "name": "skiploom",
@@ -120,18 +130,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-11-29T18:45:41.627Z"
-    },
-    {
-      "id": 468,
-      "name": "togekiss",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png",
-      "types": [
-        "fairy",
-        "flying"
-      ],
-      "totalStats": 545,
-      "grade": "SR",
-      "pulledAt": "2026-11-29T10:16:24.265Z"
     }
   ],
   "pokemon": {
@@ -2810,6 +2808,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-25T15:04:10.013Z",
       "lastPulledAt": "2026-10-27T02:13:09.604Z"
+    },
+    "578": {
+      "id": 578,
+      "name": "duosion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2026-12-04T23:28:09.339Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T23:28:09.339Z",
+      "lastPulledAt": "2026-12-04T23:28:09.339Z"
     },
     "585": {
       "id": 585,
