@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 368,
-  "updatedAt": "2026-12-04T23:28:09.339Z",
+  "totalPulls": 369,
+  "updatedAt": "2026-12-05T04:40:37.579Z",
   "lastPull": {
-    "id": 578,
-    "name": "duosion",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+    "id": 461,
+    "name": "weavile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
     "types": [
-      "psychic"
+      "dark",
+      "ice"
     ],
-    "totalStats": 370,
-    "grade": "N",
-    "pulledAt": "2026-12-04T23:28:09.339Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-05T04:40:37.579Z"
   },
   "pulls": [
+    {
+      "id": 461,
+      "name": "weavile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+      "types": [
+        "dark",
+        "ice"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-05T04:40:37.579Z"
+    },
     {
       "id": 578,
       "name": "duosion",
@@ -118,18 +131,6 @@
       "totalStats": 275,
       "grade": "N",
       "pulledAt": "2026-11-30T00:54:02.839Z"
-    },
-    {
-      "id": 730,
-      "name": "primarina",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/730.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-11-29T18:45:41.627Z"
     }
   ],
   "pokemon": {
@@ -2402,10 +2403,10 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-10-29T19:08:06.554Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T19:08:06.554Z",
-      "lastPulledAt": "2026-10-29T19:08:06.554Z"
+      "lastPulledAt": "2026-12-05T04:40:37.579Z"
     },
     "465": {
       "id": 465,
