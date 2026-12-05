@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-12-05T04:40:37.579Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-12-05T13:51:45.653Z",
   "lastPull": {
-    "id": 461,
-    "name": "weavile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+    "id": 680,
+    "name": "doublade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
     "types": [
-      "dark",
-      "ice"
+      "steel",
+      "ghost"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-12-05T04:40:37.579Z"
+    "totalStats": 448,
+    "grade": "R",
+    "pulledAt": "2026-12-05T13:51:45.653Z"
   },
   "pulls": [
+    {
+      "id": 680,
+      "name": "doublade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2026-12-05T13:51:45.653Z"
+    },
     {
       "id": 461,
       "name": "weavile",
@@ -119,18 +131,6 @@
       "totalStats": 380,
       "grade": "N",
       "pulledAt": "2026-11-30T09:35:56.658Z"
-    },
-    {
-      "id": 946,
-      "name": "bramblin",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
-      "types": [
-        "grass",
-        "ghost"
-      ],
-      "totalStats": 275,
-      "grade": "N",
-      "pulledAt": "2026-11-30T00:54:02.839Z"
     }
   ],
   "pokemon": {
@@ -3212,10 +3212,10 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-10-06T13:36:27.126Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-06T13:36:27.126Z",
-      "lastPulledAt": "2026-11-25T11:49:29.134Z"
+      "lastPulledAt": "2026-12-05T13:51:45.653Z"
     },
     "698": {
       "id": 698,
