@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalPulls": 371,
-  "updatedAt": "2026-12-05T21:47:52.629Z",
+  "totalPulls": 372,
+  "updatedAt": "2026-12-06T02:49:51.826Z",
   "lastPull": {
     "id": 345,
     "name": "lileep",
@@ -12,9 +12,21 @@
     ],
     "totalStats": 355,
     "grade": "N",
-    "pulledAt": "2026-12-05T21:47:52.629Z"
+    "pulledAt": "2026-12-06T02:49:51.826Z"
   },
   "pulls": [
+    {
+      "id": 345,
+      "name": "lileep",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png",
+      "types": [
+        "rock",
+        "grass"
+      ],
+      "totalStats": 355,
+      "grade": "N",
+      "pulledAt": "2026-12-06T02:49:51.826Z"
+    },
     {
       "id": 345,
       "name": "lileep",
@@ -120,17 +132,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-01T11:36:04.436Z"
-    },
-    {
-      "id": 296,
-      "name": "makuhita",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 237,
-      "grade": "N",
-      "pulledAt": "2026-11-30T22:53:57.079Z"
     }
   ],
   "pokemon": {
@@ -1938,10 +1939,10 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-12-05T21:47:52.629Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-05T21:47:52.629Z",
-      "lastPulledAt": "2026-12-05T21:47:52.629Z"
+      "lastPulledAt": "2026-12-06T02:49:51.826Z"
     },
     "347": {
       "id": 347,
