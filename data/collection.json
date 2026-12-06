@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-12-06T11:06:59.874Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-06T19:15:31.080Z",
   "lastPull": {
-    "id": 614,
-    "name": "beartic",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
+    "id": 176,
+    "name": "togetic",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
     "types": [
-      "ice"
+      "fairy",
+      "flying"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-06T11:06:59.874Z"
+    "totalStats": 405,
+    "grade": "R",
+    "pulledAt": "2026-12-06T19:15:31.080Z"
   },
   "pulls": [
+    {
+      "id": 176,
+      "name": "togetic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-06T19:15:31.080Z"
+    },
     {
       "id": 614,
       "name": "beartic",
@@ -118,18 +131,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-03T11:56:56.541Z"
-    },
-    {
-      "id": 1025,
-      "name": "pecharunt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1025.png",
-      "types": [
-        "poison",
-        "ghost"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-02T09:25:03.823Z"
     }
   ],
   "pokemon": {
@@ -1192,6 +1193,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T12:47:01.952Z",
       "lastPulledAt": "2026-10-04T12:47:01.952Z"
+    },
+    "176": {
+      "id": 176,
+      "name": "togetic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-06T19:15:31.080Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T19:15:31.080Z",
+      "lastPulledAt": "2026-12-06T19:15:31.080Z"
     },
     "178": {
       "id": 178,
