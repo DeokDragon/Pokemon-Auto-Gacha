@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 372,
-  "updatedAt": "2026-12-06T02:49:51.826Z",
+  "totalPulls": 373,
+  "updatedAt": "2026-12-06T11:06:59.874Z",
   "lastPull": {
-    "id": 345,
-    "name": "lileep",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png",
+    "id": 614,
+    "name": "beartic",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
     "types": [
-      "rock",
-      "grass"
+      "ice"
     ],
-    "totalStats": 355,
-    "grade": "N",
-    "pulledAt": "2026-12-06T02:49:51.826Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-06T11:06:59.874Z"
   },
   "pulls": [
+    {
+      "id": 614,
+      "name": "beartic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T11:06:59.874Z"
+    },
     {
       "id": 345,
       "name": "lileep",
@@ -120,18 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-02T09:25:03.823Z"
-    },
-    {
-      "id": 941,
-      "name": "kilowattrel",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png",
-      "types": [
-        "electric",
-        "flying"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-01T11:36:04.436Z"
     }
   ],
   "pokemon": {
@@ -2936,6 +2934,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T22:36:58.866Z",
       "lastPulledAt": "2026-11-06T08:33:31.961Z"
+    },
+    "614": {
+      "id": 614,
+      "name": "beartic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T11:06:59.874Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T11:06:59.874Z",
+      "lastPulledAt": "2026-12-06T11:06:59.874Z"
     },
     "616": {
       "id": 616,
