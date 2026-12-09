@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-09T05:29:57.047Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-09T19:20:36.429Z",
   "lastPull": {
-    "id": 812,
-    "name": "rillaboom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png",
+    "id": 379,
+    "name": "registeel",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png",
     "types": [
-      "grass"
+      "steel"
     ],
-    "totalStats": 530,
+    "totalStats": 580,
     "grade": "SR",
-    "pulledAt": "2026-12-09T05:29:57.047Z"
+    "pulledAt": "2026-12-09T19:20:36.429Z"
   },
   "pulls": [
+    {
+      "id": 379,
+      "name": "registeel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png",
+      "types": [
+        "steel"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-09T19:20:36.429Z"
+    },
     {
       "id": 812,
       "name": "rillaboom",
@@ -115,18 +126,6 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-12-06T02:49:51.826Z"
-    },
-    {
-      "id": 345,
-      "name": "lileep",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png",
-      "types": [
-        "rock",
-        "grass"
-      ],
-      "totalStats": 355,
-      "grade": "N",
-      "pulledAt": "2026-12-05T21:47:52.629Z"
     }
   ],
   "pokemon": {
@@ -2093,6 +2092,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-13T21:20:30.296Z",
       "lastPulledAt": "2026-10-13T21:20:30.296Z"
+    },
+    "379": {
+      "id": 379,
+      "name": "registeel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png",
+      "types": [
+        "steel"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-09T19:20:36.429Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T19:20:36.429Z",
+      "lastPulledAt": "2026-12-09T19:20:36.429Z"
     },
     "381": {
       "id": 381,
