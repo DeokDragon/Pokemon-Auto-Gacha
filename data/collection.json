@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-09T19:20:36.429Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-10T08:30:04.546Z",
   "lastPull": {
-    "id": 379,
-    "name": "registeel",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png",
+    "id": 721,
+    "name": "volcanion",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
     "types": [
-      "steel"
+      "fire",
+      "water"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-09T19:20:36.429Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-10T08:30:04.546Z"
   },
   "pulls": [
+    {
+      "id": 721,
+      "name": "volcanion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
+      "types": [
+        "fire",
+        "water"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-10T08:30:04.546Z"
+    },
     {
       "id": 379,
       "name": "registeel",
@@ -114,18 +127,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-06T11:06:59.874Z"
-    },
-    {
-      "id": 345,
-      "name": "lileep",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png",
-      "types": [
-        "rock",
-        "grass"
-      ],
-      "totalStats": 355,
-      "grade": "N",
-      "pulledAt": "2026-12-06T02:49:51.826Z"
     }
   ],
   "pokemon": {
@@ -3460,6 +3461,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T22:58:35.196Z",
       "lastPulledAt": "2026-10-11T22:58:35.196Z"
+    },
+    "721": {
+      "id": 721,
+      "name": "volcanion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
+      "types": [
+        "fire",
+        "water"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-10T08:30:04.546Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-10T08:30:04.546Z",
+      "lastPulledAt": "2026-12-10T08:30:04.546Z"
     },
     "722": {
       "id": 722,
