@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 383,
-  "updatedAt": "2026-12-11T01:57:06.658Z",
+  "totalPulls": 384,
+  "updatedAt": "2026-12-11T17:57:05.622Z",
   "lastPull": {
-    "id": 569,
-    "name": "garbodor",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
+    "id": 662,
+    "name": "fletchinder",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
     "types": [
-      "poison"
+      "fire",
+      "flying"
     ],
-    "totalStats": 474,
-    "grade": "R",
-    "pulledAt": "2026-12-11T01:57:06.658Z"
+    "totalStats": 382,
+    "grade": "N",
+    "pulledAt": "2026-12-11T17:57:05.622Z"
   },
   "pulls": [
+    {
+      "id": 662,
+      "name": "fletchinder",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "totalStats": 382,
+      "grade": "N",
+      "pulledAt": "2026-12-11T17:57:05.622Z"
+    },
     {
       "id": 569,
       "name": "garbodor",
@@ -114,18 +127,6 @@
       "totalStats": 218,
       "grade": "N",
       "pulledAt": "2026-12-07T01:18:24.248Z"
-    },
-    {
-      "id": 176,
-      "name": "togetic",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
-      "types": [
-        "fairy",
-        "flying"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-06T19:15:31.080Z"
     }
   ],
   "pokemon": {
@@ -3253,10 +3254,10 @@
       "totalStats": 382,
       "grade": "N",
       "pulledAt": "2026-10-25T21:07:12.950Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-25T21:07:12.950Z",
-      "lastPulledAt": "2026-10-25T21:07:12.950Z"
+      "lastPulledAt": "2026-12-11T17:57:05.622Z"
     },
     "664": {
       "id": 664,
