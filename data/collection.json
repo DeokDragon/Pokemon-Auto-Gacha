@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 382,
-  "updatedAt": "2026-12-10T08:30:04.546Z",
+  "totalPulls": 383,
+  "updatedAt": "2026-12-11T01:57:06.658Z",
   "lastPull": {
-    "id": 721,
-    "name": "volcanion",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
+    "id": 569,
+    "name": "garbodor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
     "types": [
-      "fire",
-      "water"
+      "poison"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-10T08:30:04.546Z"
+    "totalStats": 474,
+    "grade": "R",
+    "pulledAt": "2026-12-11T01:57:06.658Z"
   },
   "pulls": [
+    {
+      "id": 569,
+      "name": "garbodor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 474,
+      "grade": "R",
+      "pulledAt": "2026-12-11T01:57:06.658Z"
+    },
     {
       "id": 721,
       "name": "volcanion",
@@ -116,17 +126,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-06T19:15:31.080Z"
-    },
-    {
-      "id": 614,
-      "name": "beartic",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T11:06:59.874Z"
     }
   ],
   "pokemon": {
@@ -2852,6 +2851,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T09:06:34.631Z",
       "lastPulledAt": "2026-10-07T09:06:34.631Z"
+    },
+    "569": {
+      "id": 569,
+      "name": "garbodor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 474,
+      "grade": "R",
+      "pulledAt": "2026-12-11T01:57:06.658Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T01:57:06.658Z",
+      "lastPulledAt": "2026-12-11T01:57:06.658Z"
     },
     "577": {
       "id": 577,
