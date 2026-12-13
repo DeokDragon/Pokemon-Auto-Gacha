@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 386,
-  "updatedAt": "2026-12-13T01:25:31.010Z",
+  "totalPulls": 387,
+  "updatedAt": "2026-12-13T14:53:52.008Z",
   "lastPull": {
-    "id": 608,
-    "name": "lampent",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
+    "id": 752,
+    "name": "araquanid",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
     "types": [
-      "ghost",
-      "fire"
+      "water",
+      "bug"
     ],
-    "totalStats": 370,
-    "grade": "N",
-    "pulledAt": "2026-12-13T01:25:31.010Z"
+    "totalStats": 454,
+    "grade": "R",
+    "pulledAt": "2026-12-13T14:53:52.008Z"
   },
   "pulls": [
+    {
+      "id": 752,
+      "name": "araquanid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-13T14:53:52.008Z"
+    },
     {
       "id": 608,
       "name": "lampent",
@@ -116,17 +128,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-12-08T08:40:43.184Z"
-    },
-    {
-      "id": 470,
-      "name": "leafeon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-07T23:45:30.010Z"
     }
   ],
   "pokemon": {
@@ -3649,6 +3650,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-20T15:12:48.505Z",
       "lastPulledAt": "2026-11-21T07:37:21.410Z"
+    },
+    "752": {
+      "id": 752,
+      "name": "araquanid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-13T14:53:52.008Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T14:53:52.008Z",
+      "lastPulledAt": "2026-12-13T14:53:52.008Z"
     },
     "753": {
       "id": 753,
