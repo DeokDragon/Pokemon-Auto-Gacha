@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-13T14:53:52.008Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-14T05:29:40.239Z",
   "lastPull": {
-    "id": 752,
-    "name": "araquanid",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+    "id": 252,
+    "name": "treecko",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
     "types": [
-      "water",
-      "bug"
+      "grass"
     ],
-    "totalStats": 454,
-    "grade": "R",
-    "pulledAt": "2026-12-13T14:53:52.008Z"
+    "totalStats": 310,
+    "grade": "N",
+    "pulledAt": "2026-12-14T05:29:40.239Z"
   },
   "pulls": [
+    {
+      "id": 252,
+      "name": "treecko",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-14T05:29:40.239Z"
+    },
     {
       "id": 752,
       "name": "araquanid",
@@ -117,17 +127,6 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-12-08T20:56:37.467Z"
-    },
-    {
-      "id": 204,
-      "name": "pineco",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/204.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-12-08T08:40:43.184Z"
     }
   ],
   "pokemon": {
@@ -1550,6 +1549,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T15:31:34.727Z",
       "lastPulledAt": "2026-10-28T15:31:34.727Z"
+    },
+    "252": {
+      "id": 252,
+      "name": "treecko",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-14T05:29:40.239Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-14T05:29:40.239Z",
+      "lastPulledAt": "2026-12-14T05:29:40.239Z"
     },
     "254": {
       "id": 254,
