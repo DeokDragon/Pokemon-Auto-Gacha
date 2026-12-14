@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-14T05:29:40.239Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-14T23:15:20.827Z",
   "lastPull": {
-    "id": 252,
-    "name": "treecko",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+    "id": 962,
+    "name": "bombirdier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
     "types": [
-      "grass"
+      "flying",
+      "dark"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-14T05:29:40.239Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-14T23:15:20.827Z"
   },
   "pulls": [
+    {
+      "id": 962,
+      "name": "bombirdier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+      "types": [
+        "flying",
+        "dark"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-14T23:15:20.827Z"
+    },
     {
       "id": 252,
       "name": "treecko",
@@ -116,17 +129,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-09T05:29:57.047Z"
-    },
-    {
-      "id": 960,
-      "name": "wiglett",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 245,
-      "grade": "N",
-      "pulledAt": "2026-12-08T20:56:37.467Z"
     }
   ],
   "pokemon": {
@@ -4906,6 +4908,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-26T19:33:15.358Z",
       "lastPulledAt": "2026-11-16T00:12:44.717Z"
+    },
+    "962": {
+      "id": 962,
+      "name": "bombirdier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+      "types": [
+        "flying",
+        "dark"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-14T23:15:20.827Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-14T23:15:20.827Z",
+      "lastPulledAt": "2026-12-14T23:15:20.827Z"
     },
     "963": {
       "id": 963,
