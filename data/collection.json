@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-12-16T07:54:45.070Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-12-16T18:44:45.612Z",
   "lastPull": {
-    "id": 736,
-    "name": "grubbin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
+    "id": 359,
+    "name": "absol",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
     "types": [
-      "bug"
+      "dark"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-16T07:54:45.070Z"
+    "totalStats": 465,
+    "grade": "R",
+    "pulledAt": "2026-12-16T18:44:45.612Z"
   },
   "pulls": [
+    {
+      "id": 359,
+      "name": "absol",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-16T18:44:45.612Z"
+    },
     {
       "id": 736,
       "name": "grubbin",
@@ -116,18 +127,6 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-12-11T01:57:06.658Z"
-    },
-    {
-      "id": 721,
-      "name": "volcanion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
-      "types": [
-        "fire",
-        "water"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-10T08:30:04.546Z"
     }
   ],
   "pokemon": {
@@ -2027,10 +2026,10 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-10-04T06:26:26.091Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T06:26:26.091Z",
-      "lastPulledAt": "2026-11-04T23:57:44.733Z"
+      "lastPulledAt": "2026-12-16T18:44:45.612Z"
     },
     "360": {
       "id": 360,
