@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 395,
-  "updatedAt": "2026-12-17T13:48:07.305Z",
+  "totalPulls": 396,
+  "updatedAt": "2026-12-17T18:42:47.981Z",
   "lastPull": {
-    "id": 291,
-    "name": "ninjask",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
+    "id": 160,
+    "name": "feraligatr",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
     "types": [
-      "bug",
-      "flying"
+      "water"
     ],
-    "totalStats": 456,
-    "grade": "R",
-    "pulledAt": "2026-12-17T13:48:07.305Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T18:42:47.981Z"
   },
   "pulls": [
+    {
+      "id": 160,
+      "name": "feraligatr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T18:42:47.981Z"
+    },
     {
       "id": 291,
       "name": "ninjask",
@@ -117,18 +127,6 @@
       "totalStats": 454,
       "grade": "R",
       "pulledAt": "2026-12-13T14:53:52.008Z"
-    },
-    {
-      "id": 608,
-      "name": "lampent",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
-      "types": [
-        "ghost",
-        "fire"
-      ],
-      "totalStats": 370,
-      "grade": "N",
-      "pulledAt": "2026-12-13T01:25:31.010Z"
     }
   ],
   "pokemon": {
@@ -1081,6 +1079,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T06:14:16.558Z",
       "lastPulledAt": "2026-09-22T06:14:16.558Z"
+    },
+    "160": {
+      "id": 160,
+      "name": "feraligatr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T18:42:47.981Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T18:42:47.981Z",
+      "lastPulledAt": "2026-12-17T18:42:47.981Z"
     },
     "163": {
       "id": 163,
