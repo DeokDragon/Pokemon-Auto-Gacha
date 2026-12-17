@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 392,
-  "updatedAt": "2026-12-16T18:44:45.612Z",
+  "totalPulls": 393,
+  "updatedAt": "2026-12-17T00:38:21.058Z",
   "lastPull": {
-    "id": 359,
-    "name": "absol",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+    "id": 259,
+    "name": "marshtomp",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png",
     "types": [
-      "dark"
+      "water",
+      "ground"
     ],
-    "totalStats": 465,
+    "totalStats": 405,
     "grade": "R",
-    "pulledAt": "2026-12-16T18:44:45.612Z"
+    "pulledAt": "2026-12-17T00:38:21.058Z"
   },
   "pulls": [
+    {
+      "id": 259,
+      "name": "marshtomp",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-17T00:38:21.058Z"
+    },
     {
       "id": 359,
       "name": "absol",
@@ -116,17 +129,6 @@
       "totalStats": 382,
       "grade": "N",
       "pulledAt": "2026-12-11T17:57:05.622Z"
-    },
-    {
-      "id": 569,
-      "name": "garbodor",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 474,
-      "grade": "R",
-      "pulledAt": "2026-12-11T01:57:06.658Z"
     }
   ],
   "pokemon": {
@@ -1610,6 +1612,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T16:03:50.766Z",
       "lastPulledAt": "2026-09-26T16:03:50.766Z"
+    },
+    "259": {
+      "id": 259,
+      "name": "marshtomp",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-17T00:38:21.058Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T00:38:21.058Z",
+      "lastPulledAt": "2026-12-17T00:38:21.058Z"
     },
     "265": {
       "id": 265,
