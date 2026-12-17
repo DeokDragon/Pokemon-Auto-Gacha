@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 396,
-  "updatedAt": "2026-12-17T18:42:47.981Z",
+  "totalPulls": 397,
+  "updatedAt": "2026-12-17T22:34:43.697Z",
   "lastPull": {
-    "id": 160,
-    "name": "feraligatr",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+    "id": 722,
+    "name": "rowlet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
     "types": [
-      "water"
+      "grass",
+      "flying"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-17T18:42:47.981Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-17T22:34:43.697Z"
   },
   "pulls": [
+    {
+      "id": 722,
+      "name": "rowlet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-17T22:34:43.697Z"
+    },
     {
       "id": 160,
       "name": "feraligatr",
@@ -115,18 +128,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-14T05:29:40.239Z"
-    },
-    {
-      "id": 752,
-      "name": "araquanid",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
-      "types": [
-        "water",
-        "bug"
-      ],
-      "totalStats": 454,
-      "grade": "R",
-      "pulledAt": "2026-12-13T14:53:52.008Z"
     }
   ],
   "pokemon": {
@@ -3612,10 +3613,10 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-10-21T00:55:18.799Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T00:55:18.799Z",
-      "lastPulledAt": "2026-10-21T00:55:18.799Z"
+      "lastPulledAt": "2026-12-17T22:34:43.697Z"
     },
     "723": {
       "id": 723,
