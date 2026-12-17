@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 394,
-  "updatedAt": "2026-12-17T06:38:46.628Z",
+  "totalPulls": 395,
+  "updatedAt": "2026-12-17T13:48:07.305Z",
   "lastPull": {
-    "id": 888,
-    "name": "zacian",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/888.png",
+    "id": 291,
+    "name": "ninjask",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
     "types": [
-      "fairy"
+      "bug",
+      "flying"
     ],
-    "totalStats": 660,
-    "grade": "SSR",
-    "pulledAt": "2026-12-17T06:38:46.628Z"
+    "totalStats": 456,
+    "grade": "R",
+    "pulledAt": "2026-12-17T13:48:07.305Z"
   },
   "pulls": [
+    {
+      "id": 291,
+      "name": "ninjask",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 456,
+      "grade": "R",
+      "pulledAt": "2026-12-17T13:48:07.305Z"
+    },
     {
       "id": 888,
       "name": "zacian",
@@ -116,17 +129,6 @@
       "totalStats": 370,
       "grade": "N",
       "pulledAt": "2026-12-13T01:25:31.010Z"
-    },
-    {
-      "id": 223,
-      "name": "remoraid",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-12T09:21:13.595Z"
     }
   ],
   "pokemon": {
@@ -1720,6 +1722,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-19T21:35:42.046Z",
       "lastPulledAt": "2026-10-19T21:35:42.046Z"
+    },
+    "291": {
+      "id": 291,
+      "name": "ninjask",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 456,
+      "grade": "R",
+      "pulledAt": "2026-12-17T13:48:07.305Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T13:48:07.305Z",
+      "lastPulledAt": "2026-12-17T13:48:07.305Z"
     },
     "292": {
       "id": 292,
