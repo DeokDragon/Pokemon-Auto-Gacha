@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-18T14:16:05.201Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-18T19:02:51.351Z",
   "lastPull": {
-    "id": 914,
-    "name": "quaquaval",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/914.png",
+    "id": 475,
+    "name": "gallade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
     "types": [
-      "water",
+      "psychic",
       "fighting"
     ],
-    "totalStats": 530,
+    "totalStats": 518,
     "grade": "SR",
-    "pulledAt": "2026-12-18T14:16:05.201Z"
+    "pulledAt": "2026-12-18T19:02:51.351Z"
   },
   "pulls": [
+    {
+      "id": 475,
+      "name": "gallade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+      "types": [
+        "psychic",
+        "fighting"
+      ],
+      "totalStats": 518,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T19:02:51.351Z"
+    },
     {
       "id": 914,
       "name": "quaquaval",
@@ -118,17 +130,6 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-16T18:44:45.612Z"
-    },
-    {
-      "id": 736,
-      "name": "grubbin",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-16T07:54:45.070Z"
     }
   ],
   "pokemon": {
@@ -2652,6 +2653,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-07T23:45:30.010Z",
       "lastPulledAt": "2026-12-07T23:45:30.010Z"
+    },
+    "475": {
+      "id": 475,
+      "name": "gallade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+      "types": [
+        "psychic",
+        "fighting"
+      ],
+      "totalStats": 518,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T19:02:51.351Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T19:02:51.351Z",
+      "lastPulledAt": "2026-12-18T19:02:51.351Z"
     },
     "476": {
       "id": 476,
