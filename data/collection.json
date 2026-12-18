@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 401,
-  "updatedAt": "2026-12-18T19:02:51.351Z",
+  "totalPulls": 402,
+  "updatedAt": "2026-12-18T22:44:12.291Z",
   "lastPull": {
-    "id": 475,
-    "name": "gallade",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+    "id": 244,
+    "name": "entei",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png",
     "types": [
-      "psychic",
-      "fighting"
+      "fire"
     ],
-    "totalStats": 518,
+    "totalStats": 580,
     "grade": "SR",
-    "pulledAt": "2026-12-18T19:02:51.351Z"
+    "pulledAt": "2026-12-18T22:44:12.291Z"
   },
   "pulls": [
+    {
+      "id": 244,
+      "name": "entei",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T22:44:12.291Z"
+    },
     {
       "id": 475,
       "name": "gallade",
@@ -119,17 +129,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-17T00:38:21.058Z"
-    },
-    {
-      "id": 359,
-      "name": "absol",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-16T18:44:45.612Z"
     }
   ],
   "pokemon": {
@@ -1551,6 +1550,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T12:05:14.057Z",
       "lastPulledAt": "2026-11-26T12:51:45.266Z"
+    },
+    "244": {
+      "id": 244,
+      "name": "entei",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T22:44:12.291Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T22:44:12.291Z",
+      "lastPulledAt": "2026-12-18T22:44:12.291Z"
     },
     "246": {
       "id": 246,
