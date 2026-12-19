@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 407,
-  "updatedAt": "2026-12-19T20:36:10.672Z",
+  "totalPulls": 408,
+  "updatedAt": "2026-12-19T23:31:01.687Z",
   "lastPull": {
-    "id": 550,
-    "name": "basculin-red-striped",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
+    "id": 570,
+    "name": "zorua",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png",
     "types": [
-      "water"
+      "dark"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-19T20:36:10.672Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-19T23:31:01.687Z"
   },
   "pulls": [
+    {
+      "id": 570,
+      "name": "zorua",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-19T23:31:01.687Z"
+    },
     {
       "id": 550,
       "name": "basculin-red-striped",
@@ -117,17 +128,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-12-18T07:21:45.263Z"
-    },
-    {
-      "id": 412,
-      "name": "burmy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/412.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 224,
-      "grade": "N",
-      "pulledAt": "2026-12-18T01:45:16.330Z"
     }
   ],
   "pokemon": {
@@ -3068,6 +3068,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-11T01:57:06.658Z",
       "lastPulledAt": "2026-12-11T01:57:06.658Z"
+    },
+    "570": {
+      "id": 570,
+      "name": "zorua",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-19T23:31:01.687Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T23:31:01.687Z",
+      "lastPulledAt": "2026-12-19T23:31:01.687Z"
     },
     "577": {
       "id": 577,
