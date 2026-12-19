@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-19T17:42:15.238Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-19T20:36:10.672Z",
   "lastPull": {
-    "id": 326,
-    "name": "grumpig",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
+    "id": 550,
+    "name": "basculin-red-striped",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
     "types": [
-      "psychic"
+      "water"
     ],
-    "totalStats": 470,
+    "totalStats": 460,
     "grade": "R",
-    "pulledAt": "2026-12-19T17:42:15.238Z"
+    "pulledAt": "2026-12-19T20:36:10.672Z"
   },
   "pulls": [
+    {
+      "id": 550,
+      "name": "basculin-red-striped",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-19T20:36:10.672Z"
+    },
     {
       "id": 326,
       "name": "grumpig",
@@ -117,18 +128,6 @@
       "totalStats": 224,
       "grade": "N",
       "pulledAt": "2026-12-18T01:45:16.330Z"
-    },
-    {
-      "id": 722,
-      "name": "rowlet",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
-      "types": [
-        "grass",
-        "flying"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-12-17T22:34:43.697Z"
     }
   ],
   "pokemon": {
@@ -3018,10 +3017,10 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-09-29T00:38:26.955Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T00:38:26.955Z",
-      "lastPulledAt": "2026-09-29T00:38:26.955Z"
+      "lastPulledAt": "2026-12-19T20:36:10.672Z"
     },
     "553": {
       "id": 553,
