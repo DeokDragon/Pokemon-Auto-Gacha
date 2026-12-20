@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-20T19:08:51.404Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-20T22:23:52.055Z",
   "lastPull": {
-    "id": 222,
-    "name": "corsola",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png",
+    "id": 660,
+    "name": "diggersby",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
     "types": [
-      "water",
-      "rock"
+      "normal",
+      "ground"
     ],
-    "totalStats": 410,
+    "totalStats": 423,
     "grade": "R",
-    "pulledAt": "2026-12-20T19:08:51.404Z"
+    "pulledAt": "2026-12-20T22:23:52.055Z"
   },
   "pulls": [
+    {
+      "id": 660,
+      "name": "diggersby",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
+      "types": [
+        "normal",
+        "ground"
+      ],
+      "totalStats": 423,
+      "grade": "R",
+      "pulledAt": "2026-12-20T22:23:52.055Z"
+    },
     {
       "id": 222,
       "name": "corsola",
@@ -118,17 +130,6 @@
       "totalStats": 519,
       "grade": "SR",
       "pulledAt": "2026-12-19T07:03:15.916Z"
-    },
-    {
-      "id": 355,
-      "name": "duskull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png",
-      "types": [
-        "ghost"
-      ],
-      "totalStats": 295,
-      "grade": "N",
-      "pulledAt": "2026-12-19T01:44:28.380Z"
     }
   ],
   "pokemon": {
@@ -3507,6 +3508,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T21:24:02.393Z",
       "lastPulledAt": "2026-10-16T21:24:02.393Z"
+    },
+    "660": {
+      "id": 660,
+      "name": "diggersby",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
+      "types": [
+        "normal",
+        "ground"
+      ],
+      "totalStats": 423,
+      "grade": "R",
+      "pulledAt": "2026-12-20T22:23:52.055Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T22:23:52.055Z",
+      "lastPulledAt": "2026-12-20T22:23:52.055Z"
     },
     "662": {
       "id": 662,
