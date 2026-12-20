@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-20T02:21:28.237Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-20T08:38:30.400Z",
   "lastPull": {
-    "id": 699,
-    "name": "aurorus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
+    "id": 270,
+    "name": "lotad",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
     "types": [
-      "rock",
-      "ice"
+      "water",
+      "grass"
     ],
-    "totalStats": 521,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T02:21:28.237Z"
+    "totalStats": 220,
+    "grade": "N",
+    "pulledAt": "2026-12-20T08:38:30.400Z"
   },
   "pulls": [
+    {
+      "id": 270,
+      "name": "lotad",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-20T08:38:30.400Z"
+    },
     {
       "id": 699,
       "name": "aurorus",
@@ -117,18 +129,6 @@
       "totalStats": 518,
       "grade": "SR",
       "pulledAt": "2026-12-18T19:02:51.351Z"
-    },
-    {
-      "id": 914,
-      "name": "quaquaval",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/914.png",
-      "types": [
-        "water",
-        "fighting"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T14:16:05.201Z"
     }
   ],
   "pokemon": {
@@ -1689,6 +1689,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T23:14:26.437Z",
       "lastPulledAt": "2026-10-23T06:35:45.549Z"
+    },
+    "270": {
+      "id": 270,
+      "name": "lotad",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-20T08:38:30.400Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T08:38:30.400Z",
+      "lastPulledAt": "2026-12-20T08:38:30.400Z"
     },
     "273": {
       "id": 273,
