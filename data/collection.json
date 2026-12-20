@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 411,
-  "updatedAt": "2026-12-20T14:52:09.444Z",
+  "totalPulls": 412,
+  "updatedAt": "2026-12-20T19:08:51.404Z",
   "lastPull": {
-    "id": 815,
-    "name": "cinderace",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png",
+    "id": 222,
+    "name": "corsola",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png",
     "types": [
-      "fire"
+      "water",
+      "rock"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T14:52:09.444Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-20T19:08:51.404Z"
   },
   "pulls": [
+    {
+      "id": 222,
+      "name": "corsola",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-20T19:08:51.404Z"
+    },
     {
       "id": 815,
       "name": "cinderace",
@@ -116,17 +129,6 @@
       "totalStats": 295,
       "grade": "N",
       "pulledAt": "2026-12-19T01:44:28.380Z"
-    },
-    {
-      "id": 244,
-      "name": "entei",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T22:44:12.291Z"
     }
   ],
   "pokemon": {
@@ -1456,6 +1458,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T22:20:16.182Z",
       "lastPulledAt": "2026-09-27T22:20:16.182Z"
+    },
+    "222": {
+      "id": 222,
+      "name": "corsola",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-20T19:08:51.404Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T19:08:51.404Z",
+      "lastPulledAt": "2026-12-20T19:08:51.404Z"
     },
     "223": {
       "id": 223,
