@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 410,
-  "updatedAt": "2026-12-20T08:38:30.400Z",
+  "totalPulls": 411,
+  "updatedAt": "2026-12-20T14:52:09.444Z",
   "lastPull": {
-    "id": 270,
-    "name": "lotad",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
+    "id": 815,
+    "name": "cinderace",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png",
     "types": [
-      "water",
-      "grass"
+      "fire"
     ],
-    "totalStats": 220,
-    "grade": "N",
-    "pulledAt": "2026-12-20T08:38:30.400Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T14:52:09.444Z"
   },
   "pulls": [
+    {
+      "id": 815,
+      "name": "cinderace",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T14:52:09.444Z"
+    },
     {
       "id": 270,
       "name": "lotad",
@@ -117,18 +127,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-18T22:44:12.291Z"
-    },
-    {
-      "id": 475,
-      "name": "gallade",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
-      "types": [
-        "psychic",
-        "fighting"
-      ],
-      "totalStats": 518,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T19:02:51.351Z"
     }
   ],
   "pokemon": {
@@ -4235,10 +4233,10 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-10-18T20:19:54.972Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T20:19:54.972Z",
-      "lastPulledAt": "2026-10-18T20:19:54.972Z"
+      "lastPulledAt": "2026-12-20T14:52:09.444Z"
     },
     "821": {
       "id": 821,
