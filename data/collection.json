@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-21T07:48:11.175Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-21T17:18:02.134Z",
   "lastPull": {
-    "id": 798,
-    "name": "kartana",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/798.png",
+    "id": 882,
+    "name": "dracovish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png",
     "types": [
-      "grass",
-      "steel"
+      "water",
+      "dragon"
     ],
-    "totalStats": 570,
+    "totalStats": 505,
     "grade": "SR",
-    "pulledAt": "2026-12-21T07:48:11.175Z"
+    "pulledAt": "2026-12-21T17:18:02.134Z"
   },
   "pulls": [
+    {
+      "id": 882,
+      "name": "dracovish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-21T17:18:02.134Z"
+    },
     {
       "id": 798,
       "name": "kartana",
@@ -118,17 +130,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-19T20:36:10.672Z"
-    },
-    {
-      "id": 326,
-      "name": "grumpig",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-19T17:42:15.238Z"
     }
   ],
   "pokemon": {
@@ -4628,6 +4629,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-25T11:46:26.849Z",
       "lastPulledAt": "2026-10-25T11:46:26.849Z"
+    },
+    "882": {
+      "id": 882,
+      "name": "dracovish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-21T17:18:02.134Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T17:18:02.134Z",
+      "lastPulledAt": "2026-12-21T17:18:02.134Z"
     },
     "883": {
       "id": 883,
