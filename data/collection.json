@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 413,
-  "updatedAt": "2026-12-20T22:23:52.055Z",
+  "totalPulls": 414,
+  "updatedAt": "2026-12-21T01:29:36.386Z",
   "lastPull": {
-    "id": 660,
-    "name": "diggersby",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
+    "id": 25,
+    "name": "pikachu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
     "types": [
-      "normal",
-      "ground"
+      "electric"
     ],
-    "totalStats": 423,
-    "grade": "R",
-    "pulledAt": "2026-12-20T22:23:52.055Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-21T01:29:36.386Z"
   },
   "pulls": [
+    {
+      "id": 25,
+      "name": "pikachu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-21T01:29:36.386Z"
+    },
     {
       "id": 660,
       "name": "diggersby",
@@ -118,18 +128,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-19T13:11:30.249Z"
-    },
-    {
-      "id": 553,
-      "name": "krookodile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png",
-      "types": [
-        "ground",
-        "dark"
-      ],
-      "totalStats": 519,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T07:03:15.916Z"
     }
   ],
   "pokemon": {
@@ -236,10 +234,10 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-09-26T11:51:34.230Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T11:51:34.230Z",
-      "lastPulledAt": "2026-09-26T11:51:34.230Z"
+      "lastPulledAt": "2026-12-21T01:29:36.386Z"
     },
     "26": {
       "id": 26,
