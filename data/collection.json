@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 420,
-  "updatedAt": "2026-12-22T19:08:41.093Z",
+  "totalPulls": 421,
+  "updatedAt": "2026-12-22T23:49:46.208Z",
   "lastPull": {
-    "id": 962,
-    "name": "bombirdier",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+    "id": 878,
+    "name": "cufant",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/878.png",
     "types": [
-      "flying",
-      "dark"
+      "steel"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-22T19:08:41.093Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-22T23:49:46.208Z"
   },
   "pulls": [
+    {
+      "id": 878,
+      "name": "cufant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/878.png",
+      "types": [
+        "steel"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-22T23:49:46.208Z"
+    },
     {
       "id": 962,
       "name": "bombirdier",
@@ -121,17 +131,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-20T19:08:51.404Z"
-    },
-    {
-      "id": 815,
-      "name": "cinderace",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T14:52:09.444Z"
     }
   ],
   "pokemon": {
@@ -4611,10 +4610,10 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-10-01T16:18:08.819Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T16:18:08.819Z",
-      "lastPulledAt": "2026-10-01T16:18:08.819Z"
+      "lastPulledAt": "2026-12-22T23:49:46.208Z"
     },
     "880": {
       "id": 880,
