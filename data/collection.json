@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 421,
-  "updatedAt": "2026-12-22T23:49:46.208Z",
+  "totalPulls": 422,
+  "updatedAt": "2026-12-23T03:55:30.649Z",
   "lastPull": {
-    "id": 878,
-    "name": "cufant",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/878.png",
+    "id": 66,
+    "name": "machop",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
     "types": [
-      "steel"
+      "fighting"
     ],
-    "totalStats": 330,
+    "totalStats": 305,
     "grade": "N",
-    "pulledAt": "2026-12-22T23:49:46.208Z"
+    "pulledAt": "2026-12-23T03:55:30.649Z"
   },
   "pulls": [
+    {
+      "id": 66,
+      "name": "machop",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-23T03:55:30.649Z"
+    },
     {
       "id": 878,
       "name": "cufant",
@@ -119,18 +130,6 @@
       "totalStats": 423,
       "grade": "R",
       "pulledAt": "2026-12-20T22:23:52.055Z"
-    },
-    {
-      "id": 222,
-      "name": "corsola",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png",
-      "types": [
-        "water",
-        "rock"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-20T19:08:51.404Z"
     }
   ],
   "pokemon": {
@@ -515,6 +514,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T21:07:05.515Z",
       "lastPulledAt": "2026-10-01T21:07:05.515Z"
+    },
+    "66": {
+      "id": 66,
+      "name": "machop",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-23T03:55:30.649Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T03:55:30.649Z",
+      "lastPulledAt": "2026-12-23T03:55:30.649Z"
     },
     "67": {
       "id": 67,
