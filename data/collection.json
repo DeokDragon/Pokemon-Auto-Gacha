@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2026-12-23T17:58:33.310Z",
+  "totalPulls": 425,
+  "updatedAt": "2026-12-23T22:48:11.392Z",
   "lastPull": {
-    "id": 250,
-    "name": "ho-oh",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png",
+    "id": 291,
+    "name": "ninjask",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
     "types": [
-      "fire",
+      "bug",
       "flying"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-23T17:58:33.310Z"
+    "totalStats": 456,
+    "grade": "R",
+    "pulledAt": "2026-12-23T22:48:11.392Z"
   },
   "pulls": [
+    {
+      "id": 291,
+      "name": "ninjask",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 456,
+      "grade": "R",
+      "pulledAt": "2026-12-23T22:48:11.392Z"
+    },
     {
       "id": 250,
       "name": "ho-oh",
@@ -120,18 +132,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-21T17:18:02.134Z"
-    },
-    {
-      "id": 798,
-      "name": "kartana",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/798.png",
-      "types": [
-        "grass",
-        "steel"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-21T07:48:11.175Z"
     }
   ],
   "pokemon": {
@@ -1862,10 +1862,10 @@
       "totalStats": 456,
       "grade": "R",
       "pulledAt": "2026-12-17T13:48:07.305Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T13:48:07.305Z",
-      "lastPulledAt": "2026-12-17T13:48:07.305Z"
+      "lastPulledAt": "2026-12-23T22:48:11.392Z"
     },
     "292": {
       "id": 292,
