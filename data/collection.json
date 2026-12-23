@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2026-12-23T03:55:30.649Z",
+  "totalPulls": 423,
+  "updatedAt": "2026-12-23T11:16:37.479Z",
   "lastPull": {
-    "id": 66,
-    "name": "machop",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+    "id": 44,
+    "name": "gloom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
     "types": [
-      "fighting"
+      "grass",
+      "poison"
     ],
-    "totalStats": 305,
+    "totalStats": 395,
     "grade": "N",
-    "pulledAt": "2026-12-23T03:55:30.649Z"
+    "pulledAt": "2026-12-23T11:16:37.479Z"
   },
   "pulls": [
+    {
+      "id": 44,
+      "name": "gloom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-23T11:16:37.479Z"
+    },
     {
       "id": 66,
       "name": "machop",
@@ -118,18 +131,6 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-12-21T01:29:36.386Z"
-    },
-    {
-      "id": 660,
-      "name": "diggersby",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
-      "types": [
-        "normal",
-        "ground"
-      ],
-      "totalStats": 423,
-      "grade": "R",
-      "pulledAt": "2026-12-20T22:23:52.055Z"
     }
   ],
   "pokemon": {
@@ -408,6 +409,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T11:41:30.613Z",
       "lastPulledAt": "2026-10-18T11:41:30.613Z"
+    },
+    "44": {
+      "id": 44,
+      "name": "gloom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-23T11:16:37.479Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T11:16:37.479Z",
+      "lastPulledAt": "2026-12-23T11:16:37.479Z"
     },
     "46": {
       "id": 46,
