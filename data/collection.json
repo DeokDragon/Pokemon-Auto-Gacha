@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 428,
-  "updatedAt": "2026-12-24T17:14:15.727Z",
+  "totalPulls": 429,
+  "updatedAt": "2026-12-24T22:02:55.286Z",
   "lastPull": {
-    "id": 802,
-    "name": "marshadow",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/802.png",
+    "id": 132,
+    "name": "ditto",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
     "types": [
-      "fighting",
-      "ghost"
+      "normal"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-24T17:14:15.727Z"
+    "totalStats": 288,
+    "grade": "N",
+    "pulledAt": "2026-12-24T22:02:55.286Z"
   },
   "pulls": [
+    {
+      "id": 132,
+      "name": "ditto",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 288,
+      "grade": "N",
+      "pulledAt": "2026-12-24T22:02:55.286Z"
+    },
     {
       "id": 802,
       "name": "marshadow",
@@ -120,18 +130,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-22T19:08:41.093Z"
-    },
-    {
-      "id": 591,
-      "name": "amoonguss",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png",
-      "types": [
-        "grass",
-        "poison"
-      ],
-      "totalStats": 464,
-      "grade": "R",
-      "pulledAt": "2026-12-22T11:58:23.419Z"
     }
   ],
   "pokemon": {
@@ -1003,10 +1001,10 @@
       "totalStats": 288,
       "grade": "N",
       "pulledAt": "2026-10-15T15:16:00.683Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T15:16:00.683Z",
-      "lastPulledAt": "2026-10-15T15:16:00.683Z"
+      "lastPulledAt": "2026-12-24T22:02:55.286Z"
     },
     "134": {
       "id": 134,
