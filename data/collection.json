@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 426,
-  "updatedAt": "2026-12-24T02:57:01.678Z",
+  "totalPulls": 427,
+  "updatedAt": "2026-12-24T10:04:48.104Z",
   "lastPull": {
-    "id": 76,
-    "name": "golem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "id": 103,
+    "name": "exeggutor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
     "types": [
-      "rock",
-      "ground"
+      "grass",
+      "psychic"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-24T02:57:01.678Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-24T10:04:48.104Z"
   },
   "pulls": [
+    {
+      "id": 103,
+      "name": "exeggutor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T10:04:48.104Z"
+    },
     {
       "id": 76,
       "name": "golem",
@@ -120,18 +132,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-22T04:23:12.835Z"
-    },
-    {
-      "id": 176,
-      "name": "togetic",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
-      "types": [
-        "fairy",
-        "flying"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-21T23:41:15.094Z"
     }
   ],
   "pokemon": {
@@ -749,6 +749,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T01:20:34.707Z",
       "lastPulledAt": "2026-11-22T01:20:34.707Z"
+    },
+    "103": {
+      "id": 103,
+      "name": "exeggutor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T10:04:48.104Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T10:04:48.104Z",
+      "lastPulledAt": "2026-12-24T10:04:48.104Z"
     },
     "105": {
       "id": 105,
