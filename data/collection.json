@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 425,
-  "updatedAt": "2026-12-23T22:48:11.392Z",
+  "totalPulls": 426,
+  "updatedAt": "2026-12-24T02:57:01.678Z",
   "lastPull": {
-    "id": 291,
-    "name": "ninjask",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
+    "id": 76,
+    "name": "golem",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
     "types": [
-      "bug",
-      "flying"
+      "rock",
+      "ground"
     ],
-    "totalStats": 456,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-23T22:48:11.392Z"
+    "pulledAt": "2026-12-24T02:57:01.678Z"
   },
   "pulls": [
+    {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-24T02:57:01.678Z"
+    },
     {
       "id": 291,
       "name": "ninjask",
@@ -120,18 +132,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-21T23:41:15.094Z"
-    },
-    {
-      "id": 882,
-      "name": "dracovish",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png",
-      "types": [
-        "water",
-        "dragon"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-21T17:18:02.134Z"
     }
   ],
   "pokemon": {
@@ -625,6 +625,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T05:41:14.296Z",
       "lastPulledAt": "2026-10-31T16:10:30.346Z"
+    },
+    "76": {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-24T02:57:01.678Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T02:57:01.678Z",
+      "lastPulledAt": "2026-12-24T02:57:01.678Z"
     },
     "78": {
       "id": 78,
