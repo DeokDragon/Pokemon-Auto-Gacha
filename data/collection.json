@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-25T02:29:58.921Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-25T09:26:24.929Z",
   "lastPull": {
-    "id": 294,
-    "name": "loudred",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
+    "id": 451,
+    "name": "skorupi",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/451.png",
     "types": [
-      "normal"
+      "poison",
+      "bug"
     ],
-    "totalStats": 360,
+    "totalStats": 330,
     "grade": "N",
-    "pulledAt": "2026-12-25T02:29:58.921Z"
+    "pulledAt": "2026-12-25T09:26:24.929Z"
   },
   "pulls": [
+    {
+      "id": 451,
+      "name": "skorupi",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/451.png",
+      "types": [
+        "poison",
+        "bug"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-25T09:26:24.929Z"
+    },
     {
       "id": 294,
       "name": "loudred",
@@ -118,17 +131,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-23T03:55:30.649Z"
-    },
-    {
-      "id": 878,
-      "name": "cufant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/878.png",
-      "types": [
-        "steel"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-12-22T23:49:46.208Z"
     }
   ],
   "pokemon": {
@@ -2726,10 +2728,10 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-10-29T00:23:57.052Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T00:23:57.052Z",
-      "lastPulledAt": "2026-10-29T00:23:57.052Z"
+      "lastPulledAt": "2026-12-25T09:26:24.929Z"
     },
     "461": {
       "id": 461,
