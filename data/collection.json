@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 429,
-  "updatedAt": "2026-12-24T22:02:55.286Z",
+  "totalPulls": 430,
+  "updatedAt": "2026-12-25T02:29:58.921Z",
   "lastPull": {
-    "id": 132,
-    "name": "ditto",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
+    "id": 294,
+    "name": "loudred",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
     "types": [
       "normal"
     ],
-    "totalStats": 288,
+    "totalStats": 360,
     "grade": "N",
-    "pulledAt": "2026-12-24T22:02:55.286Z"
+    "pulledAt": "2026-12-25T02:29:58.921Z"
   },
   "pulls": [
+    {
+      "id": 294,
+      "name": "loudred",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-25T02:29:58.921Z"
+    },
     {
       "id": 132,
       "name": "ditto",
@@ -118,18 +129,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-22T23:49:46.208Z"
-    },
-    {
-      "id": 962,
-      "name": "bombirdier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
-      "types": [
-        "flying",
-        "dark"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-22T19:08:41.093Z"
     }
   ],
   "pokemon": {
@@ -1912,6 +1911,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T19:37:33.572Z",
       "lastPulledAt": "2026-10-14T19:37:33.572Z"
+    },
+    "294": {
+      "id": 294,
+      "name": "loudred",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-25T02:29:58.921Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T02:29:58.921Z",
+      "lastPulledAt": "2026-12-25T02:29:58.921Z"
     },
     "295": {
       "id": 295,
