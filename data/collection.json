@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-26T19:24:55.059Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-26T22:56:59.670Z",
   "lastPull": {
-    "id": 701,
-    "name": "hawlucha",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/701.png",
+    "id": 516,
+    "name": "simipour",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
     "types": [
-      "fighting",
-      "flying"
+      "water"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-26T19:24:55.059Z"
+    "totalStats": 498,
+    "grade": "R",
+    "pulledAt": "2026-12-26T22:56:59.670Z"
   },
   "pulls": [
+    {
+      "id": 516,
+      "name": "simipour",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-26T22:56:59.670Z"
+    },
     {
       "id": 701,
       "name": "hawlucha",
@@ -118,18 +128,6 @@
       "totalStats": 288,
       "grade": "N",
       "pulledAt": "2026-12-24T22:02:55.286Z"
-    },
-    {
-      "id": 802,
-      "name": "marshadow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/802.png",
-      "types": [
-        "fighting",
-        "ghost"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-24T17:14:15.727Z"
     }
   ],
   "pokemon": {
@@ -3008,6 +3006,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T15:56:18.035Z",
       "lastPulledAt": "2026-09-22T15:56:18.035Z"
+    },
+    "516": {
+      "id": 516,
+      "name": "simipour",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-26T22:56:59.670Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T22:56:59.670Z",
+      "lastPulledAt": "2026-12-26T22:56:59.670Z"
     },
     "517": {
       "id": 517,
