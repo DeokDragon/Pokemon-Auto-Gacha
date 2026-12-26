@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 434,
-  "updatedAt": "2026-12-26T01:51:14.569Z",
+  "totalPulls": 435,
+  "updatedAt": "2026-12-26T08:22:14.288Z",
   "lastPull": {
-    "id": 373,
-    "name": "salamence",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+    "id": 400,
+    "name": "bibarel",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png",
     "types": [
-      "dragon",
-      "flying"
+      "normal",
+      "water"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-26T01:51:14.569Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-26T08:22:14.288Z"
   },
   "pulls": [
+    {
+      "id": 400,
+      "name": "bibarel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png",
+      "types": [
+        "normal",
+        "water"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-26T08:22:14.288Z"
+    },
     {
       "id": 373,
       "name": "salamence",
@@ -119,18 +131,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-24T02:57:01.678Z"
-    },
-    {
-      "id": 291,
-      "name": "ninjask",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 456,
-      "grade": "R",
-      "pulledAt": "2026-12-23T22:48:11.392Z"
     }
   ],
   "pokemon": {
@@ -2544,10 +2544,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-10-01T02:09:40.290Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T02:09:40.290Z",
-      "lastPulledAt": "2026-10-01T02:09:40.290Z"
+      "lastPulledAt": "2026-12-26T08:22:14.288Z"
     },
     "405": {
       "id": 405,
