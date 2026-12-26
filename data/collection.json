@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 435,
-  "updatedAt": "2026-12-26T08:22:14.288Z",
+  "totalPulls": 436,
+  "updatedAt": "2026-12-26T15:08:28.536Z",
   "lastPull": {
-    "id": 400,
-    "name": "bibarel",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png",
+    "id": 729,
+    "name": "brionne",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png",
     "types": [
-      "normal",
       "water"
     ],
-    "totalStats": 410,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-26T08:22:14.288Z"
+    "pulledAt": "2026-12-26T15:08:28.536Z"
   },
   "pulls": [
+    {
+      "id": 729,
+      "name": "brionne",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-26T15:08:28.536Z"
+    },
     {
       "id": 400,
       "name": "bibarel",
@@ -119,18 +129,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-24T10:04:48.104Z"
-    },
-    {
-      "id": 76,
-      "name": "golem",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-24T02:57:01.678Z"
     }
   ],
   "pokemon": {
@@ -3959,10 +3957,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-10-14T00:30:46.651Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T00:30:46.651Z",
-      "lastPulledAt": "2026-10-14T00:30:46.651Z"
+      "lastPulledAt": "2026-12-26T15:08:28.536Z"
     },
     "730": {
       "id": 730,
