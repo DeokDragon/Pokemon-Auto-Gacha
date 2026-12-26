@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 433,
-  "updatedAt": "2026-12-25T21:41:06.396Z",
+  "totalPulls": 434,
+  "updatedAt": "2026-12-26T01:51:14.569Z",
   "lastPull": {
-    "id": 115,
-    "name": "kangaskhan",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+    "id": 373,
+    "name": "salamence",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
     "types": [
-      "normal"
+      "dragon",
+      "flying"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-25T21:41:06.396Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-26T01:51:14.569Z"
   },
   "pulls": [
+    {
+      "id": 373,
+      "name": "salamence",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-26T01:51:14.569Z"
+    },
     {
       "id": 115,
       "name": "kangaskhan",
@@ -118,18 +131,6 @@
       "totalStats": 456,
       "grade": "R",
       "pulledAt": "2026-12-23T22:48:11.392Z"
-    },
-    {
-      "id": 250,
-      "name": "ho-oh",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-23T17:58:33.310Z"
     }
   ],
   "pokemon": {
@@ -2327,6 +2328,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-15T16:52:19.568Z",
       "lastPulledAt": "2026-12-15T16:52:19.568Z"
+    },
+    "373": {
+      "id": 373,
+      "name": "salamence",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-26T01:51:14.569Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T01:51:14.569Z",
+      "lastPulledAt": "2026-12-26T01:51:14.569Z"
     },
     "374": {
       "id": 374,
