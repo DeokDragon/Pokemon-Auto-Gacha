@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 441,
-  "updatedAt": "2026-12-27T16:22:39.242Z",
+  "totalPulls": 442,
+  "updatedAt": "2026-12-27T20:54:00.023Z",
   "lastPull": {
-    "id": 101,
-    "name": "electrode",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
+    "id": 740,
+    "name": "crabominable",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
     "types": [
-      "electric"
+      "fighting",
+      "ice"
     ],
-    "totalStats": 490,
+    "totalStats": 478,
     "grade": "R",
-    "pulledAt": "2026-12-27T16:22:39.242Z"
+    "pulledAt": "2026-12-27T20:54:00.023Z"
   },
   "pulls": [
+    {
+      "id": 740,
+      "name": "crabominable",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+      "types": [
+        "fighting",
+        "ice"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-27T20:54:00.023Z"
+    },
     {
       "id": 101,
       "name": "electrode",
@@ -116,18 +129,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-25T21:41:06.396Z"
-    },
-    {
-      "id": 207,
-      "name": "gligar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/207.png",
-      "types": [
-        "ground",
-        "flying"
-      ],
-      "totalStats": 430,
-      "grade": "R",
-      "pulledAt": "2026-12-25T16:47:06.958Z"
     }
   ],
   "pokemon": {
@@ -4053,6 +4054,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-16T07:54:45.070Z",
       "lastPulledAt": "2026-12-16T07:54:45.070Z"
+    },
+    "740": {
+      "id": 740,
+      "name": "crabominable",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+      "types": [
+        "fighting",
+        "ice"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-27T20:54:00.023Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T20:54:00.023Z",
+      "lastPulledAt": "2026-12-27T20:54:00.023Z"
     },
     "748": {
       "id": 748,
