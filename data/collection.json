@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 438,
-  "updatedAt": "2026-12-26T22:56:59.670Z",
+  "totalPulls": 439,
+  "updatedAt": "2026-12-27T02:25:05.823Z",
   "lastPull": {
-    "id": 516,
-    "name": "simipour",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
+    "id": 989,
+    "name": "sandy-shocks",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png",
     "types": [
-      "water"
+      "electric",
+      "ground"
     ],
-    "totalStats": 498,
-    "grade": "R",
-    "pulledAt": "2026-12-26T22:56:59.670Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-27T02:25:05.823Z"
   },
   "pulls": [
+    {
+      "id": 989,
+      "name": "sandy-shocks",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png",
+      "types": [
+        "electric",
+        "ground"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T02:25:05.823Z"
+    },
     {
       "id": 516,
       "name": "simipour",
@@ -117,17 +130,6 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-12-25T02:29:58.921Z"
-    },
-    {
-      "id": 132,
-      "name": "ditto",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 288,
-      "grade": "N",
-      "pulledAt": "2026-12-24T22:02:55.286Z"
     }
   ],
   "pokemon": {
@@ -5596,6 +5598,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-19T05:09:47.189Z",
       "lastPulledAt": "2026-10-19T05:09:47.189Z"
+    },
+    "989": {
+      "id": 989,
+      "name": "sandy-shocks",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png",
+      "types": [
+        "electric",
+        "ground"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T02:25:05.823Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T02:25:05.823Z",
+      "lastPulledAt": "2026-12-27T02:25:05.823Z"
     },
     "990": {
       "id": 990,
