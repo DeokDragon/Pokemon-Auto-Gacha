@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 444,
-  "updatedAt": "2026-12-28T07:29:58.933Z",
+  "totalPulls": 445,
+  "updatedAt": "2026-12-28T18:06:53.202Z",
   "lastPull": {
-    "id": 17,
-    "name": "pidgeotto",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+    "id": 505,
+    "name": "watchog",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
     "types": [
-      "normal",
-      "flying"
+      "normal"
     ],
-    "totalStats": 349,
-    "grade": "N",
-    "pulledAt": "2026-12-28T07:29:58.933Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-28T18:06:53.202Z"
   },
   "pulls": [
+    {
+      "id": 505,
+      "name": "watchog",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-28T18:06:53.202Z"
+    },
     {
       "id": 17,
       "name": "pidgeotto",
@@ -118,18 +128,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-26T15:08:28.536Z"
-    },
-    {
-      "id": 400,
-      "name": "bibarel",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png",
-      "types": [
-        "normal",
-        "water"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-26T08:22:14.288Z"
     }
   ],
   "pokemon": {
@@ -2994,6 +2992,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T16:18:04.140Z",
       "lastPulledAt": "2026-09-20T16:18:04.140Z"
+    },
+    "505": {
+      "id": 505,
+      "name": "watchog",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-28T18:06:53.202Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T18:06:53.202Z",
+      "lastPulledAt": "2026-12-28T18:06:53.202Z"
     },
     "507": {
       "id": 507,
