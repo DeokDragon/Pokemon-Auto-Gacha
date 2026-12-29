@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 448,
-  "updatedAt": "2026-12-29T17:02:22.036Z",
+  "totalPulls": 449,
+  "updatedAt": "2026-12-29T22:41:10.766Z",
   "lastPull": {
-    "id": 248,
-    "name": "tyranitar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
+    "id": 235,
+    "name": "smeargle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/235.png",
     "types": [
-      "rock",
-      "dark"
+      "normal"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-29T17:02:22.036Z"
+    "totalStats": 250,
+    "grade": "N",
+    "pulledAt": "2026-12-29T22:41:10.766Z"
   },
   "pulls": [
+    {
+      "id": 235,
+      "name": "smeargle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/235.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-29T22:41:10.766Z"
+    },
     {
       "id": 248,
       "name": "tyranitar",
@@ -119,18 +129,6 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-12-27T09:16:21.351Z"
-    },
-    {
-      "id": 989,
-      "name": "sandy-shocks",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png",
-      "types": [
-        "electric",
-        "ground"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T02:25:05.823Z"
     }
   ],
   "pokemon": {
@@ -1658,10 +1656,10 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-10-09T19:20:53.667Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T19:20:53.667Z",
-      "lastPulledAt": "2026-10-09T19:20:53.667Z"
+      "lastPulledAt": "2026-12-29T22:41:10.766Z"
     },
     "238": {
       "id": 238,
