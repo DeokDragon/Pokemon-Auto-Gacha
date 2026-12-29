@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 447,
-  "updatedAt": "2026-12-29T08:55:58.989Z",
+  "totalPulls": 448,
+  "updatedAt": "2026-12-29T17:02:22.036Z",
   "lastPull": {
-    "id": 475,
-    "name": "gallade",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+    "id": 248,
+    "name": "tyranitar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
     "types": [
-      "psychic",
-      "fighting"
+      "rock",
+      "dark"
     ],
-    "totalStats": 518,
-    "grade": "SR",
-    "pulledAt": "2026-12-29T08:55:58.989Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-29T17:02:22.036Z"
   },
   "pulls": [
+    {
+      "id": 248,
+      "name": "tyranitar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
+      "types": [
+        "rock",
+        "dark"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-29T17:02:22.036Z"
+    },
     {
       "id": 475,
       "name": "gallade",
@@ -119,17 +131,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-27T02:25:05.823Z"
-    },
-    {
-      "id": 516,
-      "name": "simipour",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 498,
-      "grade": "R",
-      "pulledAt": "2026-12-26T22:56:59.670Z"
     }
   ],
   "pokemon": {
@@ -1735,10 +1736,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-10-28T15:31:34.727Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T15:31:34.727Z",
-      "lastPulledAt": "2026-10-28T15:31:34.727Z"
+      "lastPulledAt": "2026-12-29T17:02:22.036Z"
     },
     "250": {
       "id": 250,
