@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 445,
-  "updatedAt": "2026-12-28T18:06:53.202Z",
+  "totalPulls": 446,
+  "updatedAt": "2026-12-29T01:50:03.655Z",
   "lastPull": {
-    "id": 505,
-    "name": "watchog",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
+    "id": 2,
+    "name": "ivysaur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
     "types": [
-      "normal"
+      "grass",
+      "poison"
     ],
-    "totalStats": 420,
+    "totalStats": 405,
     "grade": "R",
-    "pulledAt": "2026-12-28T18:06:53.202Z"
+    "pulledAt": "2026-12-29T01:50:03.655Z"
   },
   "pulls": [
+    {
+      "id": 2,
+      "name": "ivysaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-29T01:50:03.655Z"
+    },
     {
       "id": 505,
       "name": "watchog",
@@ -117,20 +130,25 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-26T19:24:55.059Z"
-    },
-    {
-      "id": 729,
-      "name": "brionne",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-26T15:08:28.536Z"
     }
   ],
   "pokemon": {
+    "2": {
+      "id": 2,
+      "name": "ivysaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-29T01:50:03.655Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T01:50:03.655Z",
+      "lastPulledAt": "2026-12-29T01:50:03.655Z"
+    },
     "4": {
       "id": 4,
       "name": "charmander",
