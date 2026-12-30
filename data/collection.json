@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-29T22:41:10.766Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-30T03:04:14.729Z",
   "lastPull": {
-    "id": 235,
-    "name": "smeargle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/235.png",
+    "id": 826,
+    "name": "orbeetle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
     "types": [
-      "normal"
+      "bug",
+      "psychic"
     ],
-    "totalStats": 250,
-    "grade": "N",
-    "pulledAt": "2026-12-29T22:41:10.766Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-30T03:04:14.729Z"
   },
   "pulls": [
+    {
+      "id": 826,
+      "name": "orbeetle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
+      "types": [
+        "bug",
+        "psychic"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T03:04:14.729Z"
+    },
     {
       "id": 235,
       "name": "smeargle",
@@ -118,17 +131,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-27T16:22:39.242Z"
-    },
-    {
-      "id": 835,
-      "name": "yamper",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/835.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 270,
-      "grade": "N",
-      "pulledAt": "2026-12-27T09:16:21.351Z"
     }
   ],
   "pokemon": {
@@ -4596,10 +4598,10 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-11-08T01:48:42.666Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T01:48:42.666Z",
-      "lastPulledAt": "2026-11-08T01:48:42.666Z"
+      "lastPulledAt": "2026-12-30T03:04:14.729Z"
     },
     "831": {
       "id": 831,
