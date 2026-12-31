@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 455,
-  "updatedAt": "2026-12-31T11:59:40.909Z",
+  "totalPulls": 456,
+  "updatedAt": "2026-12-31T19:45:37.148Z",
   "lastPull": {
-    "id": 298,
-    "name": "azurill",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/298.png",
+    "id": 265,
+    "name": "wurmple",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/265.png",
     "types": [
-      "normal",
-      "fairy"
+      "bug"
     ],
-    "totalStats": 190,
+    "totalStats": 195,
     "grade": "N",
-    "pulledAt": "2026-12-31T11:59:40.909Z"
+    "pulledAt": "2026-12-31T19:45:37.148Z"
   },
   "pulls": [
+    {
+      "id": 265,
+      "name": "wurmple",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/265.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 195,
+      "grade": "N",
+      "pulledAt": "2026-12-31T19:45:37.148Z"
+    },
     {
       "id": 298,
       "name": "azurill",
@@ -120,18 +130,6 @@
       "totalStats": 518,
       "grade": "SR",
       "pulledAt": "2026-12-29T08:55:58.989Z"
-    },
-    {
-      "id": 2,
-      "name": "ivysaur",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
-      "types": [
-        "grass",
-        "poison"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-29T01:50:03.655Z"
     }
   ],
   "pokemon": {
@@ -1860,10 +1858,10 @@
       "totalStats": 195,
       "grade": "N",
       "pulledAt": "2026-09-25T23:14:26.437Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T23:14:26.437Z",
-      "lastPulledAt": "2026-10-23T06:35:45.549Z"
+      "lastPulledAt": "2026-12-31T19:45:37.148Z"
     },
     "270": {
       "id": 270,
