@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 453,
-  "updatedAt": "2026-12-30T23:33:05.121Z",
+  "totalPulls": 454,
+  "updatedAt": "2026-12-31T03:52:36.535Z",
   "lastPull": {
-    "id": 442,
-    "name": "spiritomb",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png",
+    "id": 905,
+    "name": "enamorus-incarnate",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/905.png",
     "types": [
-      "ghost",
-      "dark"
+      "fairy",
+      "flying"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-30T23:33:05.121Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-31T03:52:36.535Z"
   },
   "pulls": [
+    {
+      "id": 905,
+      "name": "enamorus-incarnate",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/905.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T03:52:36.535Z"
+    },
     {
       "id": 442,
       "name": "spiritomb",
@@ -119,18 +131,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-28T18:06:53.202Z"
-    },
-    {
-      "id": 17,
-      "name": "pidgeotto",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 349,
-      "grade": "N",
-      "pulledAt": "2026-12-28T07:29:58.933Z"
     }
   ],
   "pokemon": {
@@ -5161,6 +5161,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-18T23:07:30.657Z",
       "lastPulledAt": "2026-11-18T23:07:30.657Z"
+    },
+    "905": {
+      "id": 905,
+      "name": "enamorus-incarnate",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/905.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T03:52:36.535Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T03:52:36.535Z",
+      "lastPulledAt": "2026-12-31T03:52:36.535Z"
     },
     "908": {
       "id": 908,
