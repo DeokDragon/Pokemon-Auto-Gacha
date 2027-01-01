@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 459,
-  "updatedAt": "2027-01-01T16:37:17.432Z",
+  "totalPulls": 460,
+  "updatedAt": "2027-01-01T22:27:17.654Z",
   "lastPull": {
-    "id": 134,
-    "name": "vaporeon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+    "id": 993,
+    "name": "iron-jugulis",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png",
     "types": [
-      "water"
+      "dark",
+      "flying"
     ],
-    "totalStats": 525,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2027-01-01T16:37:17.432Z"
+    "pulledAt": "2027-01-01T22:27:17.654Z"
   },
   "pulls": [
+    {
+      "id": 993,
+      "name": "iron-jugulis",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T22:27:17.654Z"
+    },
     {
       "id": 134,
       "name": "vaporeon",
@@ -116,18 +129,6 @@
       "totalStats": 334,
       "grade": "N",
       "pulledAt": "2026-12-30T10:37:55.231Z"
-    },
-    {
-      "id": 826,
-      "name": "orbeetle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
-      "types": [
-        "bug",
-        "psychic"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-30T03:04:14.729Z"
     }
   ],
   "pokemon": {
@@ -5858,10 +5859,10 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-09-24T19:26:11.397Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T19:26:11.397Z",
-      "lastPulledAt": "2026-09-24T19:26:11.397Z"
+      "lastPulledAt": "2027-01-01T22:27:17.654Z"
     },
     "995": {
       "id": 995,
