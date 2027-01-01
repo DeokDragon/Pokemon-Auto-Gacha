@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 457,
-  "updatedAt": "2027-01-01T00:58:16.305Z",
+  "totalPulls": 458,
+  "updatedAt": "2027-01-01T08:01:52.379Z",
   "lastPull": {
-    "id": 974,
-    "name": "cetoddle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png",
+    "id": 474,
+    "name": "porygon-z",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
     "types": [
-      "ice"
+      "normal"
     ],
-    "totalStats": 334,
-    "grade": "N",
-    "pulledAt": "2027-01-01T00:58:16.305Z"
+    "totalStats": 535,
+    "grade": "SR",
+    "pulledAt": "2027-01-01T08:01:52.379Z"
   },
   "pulls": [
+    {
+      "id": 474,
+      "name": "porygon-z",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T08:01:52.379Z"
+    },
     {
       "id": 974,
       "name": "cetoddle",
@@ -117,18 +128,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-12-29T22:41:10.766Z"
-    },
-    {
-      "id": 248,
-      "name": "tyranitar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
-      "types": [
-        "rock",
-        "dark"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-29T17:02:22.036Z"
     }
   ],
   "pokemon": {
@@ -2964,6 +2963,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-07T23:45:30.010Z",
       "lastPulledAt": "2026-12-07T23:45:30.010Z"
+    },
+    "474": {
+      "id": 474,
+      "name": "porygon-z",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T08:01:52.379Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T08:01:52.379Z",
+      "lastPulledAt": "2027-01-01T08:01:52.379Z"
     },
     "475": {
       "id": 475,
