@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 461,
-  "updatedAt": "2027-01-02T02:52:21.473Z",
+  "totalPulls": 462,
+  "updatedAt": "2027-01-02T10:00:18.468Z",
   "lastPull": {
-    "id": 31,
-    "name": "nidoqueen",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
+    "id": 410,
+    "name": "shieldon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/410.png",
     "types": [
-      "poison",
-      "ground"
+      "rock",
+      "steel"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2027-01-02T02:52:21.473Z"
+    "totalStats": 350,
+    "grade": "N",
+    "pulledAt": "2027-01-02T10:00:18.468Z"
   },
   "pulls": [
+    {
+      "id": 410,
+      "name": "shieldon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/410.png",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2027-01-02T10:00:18.468Z"
+    },
     {
       "id": 31,
       "name": "nidoqueen",
@@ -118,17 +130,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-30T23:33:05.121Z"
-    },
-    {
-      "id": 64,
-      "name": "kadabra",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 400,
-      "grade": "R",
-      "pulledAt": "2026-12-30T18:03:37.396Z"
     }
   ],
   "pokemon": {
@@ -2681,10 +2682,10 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-10-30T15:53:02.646Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-30T15:53:02.646Z",
-      "lastPulledAt": "2026-11-15T15:05:35.743Z"
+      "lastPulledAt": "2027-01-02T10:00:18.468Z"
     },
     "412": {
       "id": 412,
