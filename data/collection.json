@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 462,
-  "updatedAt": "2027-01-02T10:00:18.468Z",
+  "totalPulls": 463,
+  "updatedAt": "2027-01-02T16:53:15.819Z",
   "lastPull": {
-    "id": 410,
-    "name": "shieldon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/410.png",
+    "id": 326,
+    "name": "grumpig",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
     "types": [
-      "rock",
-      "steel"
+      "psychic"
     ],
-    "totalStats": 350,
-    "grade": "N",
-    "pulledAt": "2027-01-02T10:00:18.468Z"
+    "totalStats": 470,
+    "grade": "R",
+    "pulledAt": "2027-01-02T16:53:15.819Z"
   },
   "pulls": [
+    {
+      "id": 326,
+      "name": "grumpig",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2027-01-02T16:53:15.819Z"
+    },
     {
       "id": 410,
       "name": "shieldon",
@@ -118,18 +128,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-31T03:52:36.535Z"
-    },
-    {
-      "id": 442,
-      "name": "spiritomb",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png",
-      "types": [
-        "ghost",
-        "dark"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-30T23:33:05.121Z"
     }
   ],
   "pokemon": {
@@ -2201,10 +2199,10 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-19T17:42:15.238Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-19T17:42:15.238Z",
-      "lastPulledAt": "2026-12-19T17:42:15.238Z"
+      "lastPulledAt": "2027-01-02T16:53:15.819Z"
     },
     "328": {
       "id": 328,
